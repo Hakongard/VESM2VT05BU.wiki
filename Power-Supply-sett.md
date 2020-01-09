@@ -1,1 +1,1 @@
-Hlutirnir í power supply settinu  ert (smeltu hér)![](https://github.com/Hakongard/VESM2VT05BU/blob/master/Power%20Supply%20Learning%20Kit%20for%20UNO.pdf)
+Hlutirnir í power supply settinu  ert ![smeltu hér](https://github.com/Hakongard/VESM2VT05BU/blob/master/Power%20Supply%20Learning%20Kit%20for%20UNO.pdf)
