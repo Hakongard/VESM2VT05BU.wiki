@@ -1,1 +1,1 @@
-g
+Hlutirnir í power supply settinu  ert![](https://github.com/Hakongard/VESM2VT05BU/blob/master/Power%20Supply%20Learning%20Kit%20for%20UNO.pdf)
